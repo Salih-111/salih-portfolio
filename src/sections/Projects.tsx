@@ -66,14 +66,14 @@ function Projects() {
           <div className="grid lg:grid-cols-[1.15fr_0.85fr]">
             {/* Project Preview */}
             <div
-              className="flex min-h-[320px] items-center justify-center p-6 sm:p-8 lg:min-h-[460px]"
+              className="flex min-h-80 items-center justify-center p-6 sm:p-8 lg:min-h-115"
               style={{ backgroundColor: "var(--surface-soft)" }}
             >
               {currentProject.image ? (
                 <img
                   src={currentProject.image}
                   alt={`${currentProject.title} preview`}
-                  className="max-h-[400px] w-full rounded-2xl object-cover shadow-xl"
+                  className="max-h-100 w-full rounded-2xl object-cover shadow-xl"
                   loading="lazy"
                 />
               ) : (
