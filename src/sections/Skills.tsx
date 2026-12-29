@@ -19,13 +19,22 @@ const frontendSkills = [
   "React",
   "TypeScript",
   "Tailwind CSS",
+  "Apollo Client",
 ]
 
-const backendSkills = ["Node.js", "Express.js", "REST APIs"]
+const backendSkills = [
+  "Node.js",
+  "Express.js",
+  "REST APIs",
+  "GraphQL",
+  "Apollo Server",
+  "JWT",
+  "bcrypt",
+]
 
-const databaseSkills = ["MySQL"]
+const databaseSkills = ["MySQL", "Sequelize", "TiDB Cloud"]
 
-const toolSkills = ["Git", "GitHub", "VS Code"]
+const toolSkills = ["Git", "GitHub", "VS Code", "Vercel", "Render"]
 
 const marqueeSkills = [
   {
@@ -61,7 +70,7 @@ const marqueeSkills = [
   {
     name: "Express.js",
     icon: SiExpress,
-    color: "#ffffff",
+    color: "var(--text)",
   },
   {
     name: "MySQL",
@@ -87,14 +96,14 @@ const marqueeSkills = [
 function SkillGroup({ title, skills }: { title: string; skills: string[] }) {
   return (
     <div
-      className="group rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-[0_10px_30px_rgba(99,102,241,0.10)]"
+      className="group rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-1 hover:border-(--accent) hover:shadow-[0_10px_30px_rgba(99,102,241,0.10)]"
       style={{
         backgroundColor: "var(--surface)",
         borderColor: "var(--border)",
       }}
     >
       <h3
-        className="text-lg font-semibold transition-colors duration-300 group-hover:text-[var(--accent)]"
+        className="text-lg font-semibold transition-colors duration-300 group-hover:text-(--accent)"
         style={{ color: "var(--text)" }}
       >
         {title}
@@ -136,16 +145,15 @@ function Skills() {
             className="text-3xl font-bold tracking-tight sm:text-4xl"
             style={{ color: "var(--text)" }}
           >
-            Tools I use to build and create.
+            My development stack.
           </h2>
 
           <p
             className="mt-4 text-base leading-7"
             style={{ color: "var(--text-muted)" }}
           >
-            A combination of frontend and backend technologies, database
-            knowledge, and development tools used to build full-stack web
-            applications.
+            The technologies, frameworks, databases, and tools I use to build,
+            test, and deploy full-stack web applications.
           </p>
         </div>
 
@@ -157,12 +165,12 @@ function Skills() {
 
           <SkillGroup title="Database" skills={databaseSkills} />
 
-          <SkillGroup title="Tools" skills={toolSkills} />
+          <SkillGroup title="Tools & deployment" skills={toolSkills} />
         </div>
       </div>
 
       {/* Floating Skills Train */}
-      <div className="skills-marquee mt-16">
+      <div aria-hidden="true" className="skills-marquee mt-16">
         <div className="skills-marquee-track">
           {[...marqueeSkills, ...marqueeSkills].map(
             ({ name, icon: Icon, color }, index) => (

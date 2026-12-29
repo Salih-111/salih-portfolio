@@ -18,7 +18,7 @@ function About() {
               className="text-3xl font-bold tracking-tight sm:text-4xl"
               style={{ color: "var(--text)" }}
             >
-              Turning ideas into real web experiences.
+              Building for everyday needs.
             </h2>
 
             <div className="mt-6 space-y-4">
@@ -26,19 +26,18 @@ function About() {
                 className="max-w-xl text-base leading-8"
                 style={{ color: "var(--text-muted)" }}
               >
-                I'm a Computer Science Engineering graduate passionate about
-                building full-stack web applications that are responsive,
-                reliable, and user-friendly.
+                I’m a Computer Science and Engineering graduate passionate about
+                building responsive, reliable, and user-friendly full-stack web
+                applications.
               </p>
-              <br />
               <p
                 className="max-w-xl text-base leading-8"
                 style={{ color: "var(--text-muted)" }}
               >
-                I work with React and TypeScript on the frontend, along with
-                Node.js, Express.js, and MySQL on the backend. I enjoy learning
-                new technologies and turning ideas into practical applications
-                through hands-on projects.
+                I develop modern interfaces with React and TypeScript and build
+                backend APIs using Node.js, Express.js, and MySQL. I enjoy
+                solving real-world problems, exploring new technologies, and
+                continuously improving my skills through hands-on development.
               </p>
             </div>
           </div>

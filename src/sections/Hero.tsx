@@ -91,9 +91,9 @@ function Hero() {
               className="mt-6 max-w-xl text-base leading-7"
               style={{ color: "var(--text-muted)" }}
             >
-              I build responsive full-stack web applications using React,
-              TypeScript, Node.js, Express.js, and MySQL, creating user-friendly
-              interfaces and reliable backend APIs.
+              I build full-stack web applications with React, TypeScript,
+              Node.js and MySQL. I focus on clear interfaces and reliable
+              APIs that make everyday tasks easier.
             </p>
 
             {/* Buttons */}
@@ -109,7 +109,7 @@ function Hero() {
               </a>
 
               <a
-                href="/resume.pdf"
+                href="/Salih_Resume.pdf"
                 download
                 className="rounded-full border px-6 py-3 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5"
                 style={{
@@ -127,7 +127,7 @@ function Hero() {
               className="mt-5 font-code text-xs"
               style={{ color: "var(--text-muted)" }}
             >
-              React • TypeScript • JavaScript
+              React • TypeScript • Node.js • MySQL
             </p>
           </div>
 
@@ -170,7 +170,7 @@ function Hero() {
 
               {/* Code */}
               <div className="overflow-hidden p-6">
-                <pre className="whitespace-pre-wrap break-words font-code text-sm leading-7 sm:text-[15px]">
+                <pre className="whitespace-pre-wrap wrap-break-words font-code text-sm leading-7 sm:text-[15px]">
                   <code style={{ color: "var(--text)" }}>
                     <span style={{ color: "#c084fc" }}>const</span>{" "}
                     <span style={{ color: "var(--accent)" }}>developer</span>{" "}
